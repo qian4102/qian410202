@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">张大王の每一天</string>
+    <string name="widget_name">每日打卡 2×2</string>
+    <string name="widget_title">🌿 张大王の每一天</string>
+    <string name="widget_desc">点一下习惯即可打卡，再点一下取消（2×2 显示 4 个习惯）</string>
+    <string name="widget_name_2x3">每日打卡 2×3</string>
+    <string name="widget_desc_2x3">习惯多时用，最多显示 6 个习惯</string>
+    <string name="widget_todo_name">待办清单 2×2</string>
+    <string name="widget_todo_desc">按四象限显示未完成待办，点一下完成（显示 3 条）</string>
+    <string name="widget_todo_name_2x3">待办清单 2×3</string>
+    <string name="widget_todo_desc_2x3">按四象限显示未完成待办，最多 6 条</string>
+</resources>
