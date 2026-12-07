@@ -23,6 +23,54 @@ jobs:
         with:
           gradle-version: '8.7'
 
+      # 自动补齐根目录配置，避免网页上传遗漏文件导致编译失败
+      - name: 补齐根目录配置
+        run: |
+          cat > settings.gradle.kts <<'EOF'
+          pluginManagement {
+              repositories {
+                  google()
+                  mavenCentral()
+                  gradlePluginPortal()
+              }
+          }
+          dependencyResolutionManagement {
+              repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+              repositories {
+                  google()
+                  mavenCentral()
+              }
+          }
+          rootProject.name = "ZhangDaWangEveryday"
+          include(":app")
+          EOF
+          cat > build.gradle.kts <<'EOF'
+          plugins {
+              id("com.android.application") version "8.5.2" apply false
+          }
+          EOF
+          cat > gradle.properties <<'EOF'
+          org.gradle.jvmargs=-Xmx2048m -Dfile.encoding=UTF-8
+          android.useAndroidX=true
+          android.nonTransitiveRClass=true
+          EOF
+          mkdir -p gradle/wrapper
+          cat > gradle/wrapper/gradle-wrapper.properties <<'EOF'
+          distributionBase=GRADLE_USER_HOME
+          distributionPath=wrapper/dists
+          distributionUrl=https\://services.gradle.org/distributions/gradle-8.7-bin.zip
+          networkTimeout=10000
+          zipStoreBase=GRADLE_USER_HOME
+          zipStorePath=wrapper/dists
+          EOF
+
+      # 内置固定签名密钥：保证每次编译签名一致，覆盖安装不丢数据
+      - name: 写入固定签名密钥
+        run: |
+          mkdir -p signing
+          echo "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" | base64 -d > signing/debug.keystore
+          ls -la signing/debug.keystore
+
       - name: 编译 Debug APK
         run: gradle assembleDebug --no-daemon --stacktrace
 
