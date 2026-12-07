@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">张大王の每一天</string>
+    <string name="widget_name">每日打卡</string>
+    <string name="widget_title">🌿 张大王の每一天</string>
+    <string name="widget_desc">点一下习惯即可打卡，再点一下取消</string>
+</resources>

@@ -1,0 +1,84 @@
+{
+  "version": 2,
+  "checkin": {
+    "habits": [
+      {
+        "id": "mxa036p07uvjf",
+        "name": "产后康复",
+        "icon": "🏋️",
+        "note": "要变美，就坚持！",
+        "color": "c41-4",
+        "dailyGoal": 1,
+        "createdAt": 1796450237604,
+        "archived": false
+      },
+      {
+        "id": "mxa07jpccqj7j",
+        "name": "知识沉淀",
+        "icon": "📚",
+        "note": "哪怕1个点",
+        "color": "c34-4",
+        "dailyGoal": 1,
+        "createdAt": 1796450441088,
+        "archived": false
+      },
+      {
+        "id": "mxa0ad2fn4kyy",
+        "name": "晒太阳",
+        "icon": "☀️",
+        "note": "出门走走，不要憋闷",
+        "color": "c22-4",
+        "dailyGoal": 1,
+        "createdAt": 1796450572455,
+        "archived": false
+      }
+    ],
+    "records": {
+      "mxa036p07uvjf": {
+        "2026-11-17": 1,
+        "2026-11-18": 1,
+        "2026-11-19": 1,
+        "2026-11-20": 1,
+        "2026-11-21": 1,
+        "2026-11-22": 1,
+        "2026-11-23": 1,
+        "2026-11-24": 1,
+        "2026-11-25": 1,
+        "2026-11-26": 1,
+        "2026-11-27": 1,
+        "2026-11-29": 1,
+        "2026-12-02": 1,
+        "2026-12-05": 1
+      },
+      "mxa07jpccqj7j": {
+        "2026-12-04": 1,
+        "2026-12-03": 1,
+        "2026-12-07": 1
+      },
+      "mxa0ad2fn4kyy": {
+        "2026-12-04": 1,
+        "2026-12-05": 1,
+        "2026-12-06": 1,
+        "2026-12-07": 1
+      }
+    }
+  },
+  "media": {
+    "insp": [],
+    "materials": [],
+    "library": [],
+    "reviews": []
+  },
+  "skills": [],
+  "generic": {},
+  "meta": {
+    "privacyAccepted": true,
+    "seeded": true,
+    "nickname": "张大王",
+    "avatar": 1,
+    "quoteOffset": 0,
+    "lastBackupAt": 1796628856076,
+    "lastSnapshotAt": 1796622868086,
+    "createdAt": 1796450086083
+  }
+}
